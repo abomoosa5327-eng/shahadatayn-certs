@@ -1,0 +1,48 @@
+{
+  "id": "/",
+  "name": "شهادة إنجاز وتحفيز — شهادات التقدير",
+  "short_name": "شهادة إنجاز",
+  "description": "أنشئ شهادات تقدير لطلابك في دقائق: صمّم شهادة واحدة، أضف أسماء الطلاب دفعة واحدة، وحمّل الجميع صورًا أو PDF أو ملف ZIP — يعمل بلا إنترنت.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#f2f6fb",
+  "theme_color": "#123a78",
+  "dir": "rtl",
+  "lang": "ar",
+  "categories": [
+    "education",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

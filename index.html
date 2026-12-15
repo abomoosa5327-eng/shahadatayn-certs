@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>شهادة إنجاز وتحفيز — شهادات التقدير للمعلمين</title>
+<meta name="description" content="شهادة إنجاز وتحفيز: أنشئ شهادات تقدير لطلابك في دقائق. صمّم شهادة واحدة، ثم أضف أسماء الطلاب دفعة واحدة من لصق مباشر أو من ملف إكسل أو ملف نصي، وحمّل جميع الشهادات مرة واحدة بصيغة صور أو ملفات PDF.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="شهادة إنجاز وتحفيز — شهادات التقدير للمعلمين">
+<meta property="og:description" content="صمّم شهادتك مرة واحدة، أضف أسماء الطلاب، ثم حمّل جميع الشهادات دفعة واحدة.">
+<meta property="og:image" content="https://shahadatayn-certs.vercel.app/assets/og.png">
+<meta property="og:image:alt" content="شهادة إنجاز وتحفيز — شهادات التقدير للمعلمين">
+<meta property="og:url" content="https://shahadatayn-certs.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://shahadatayn-certs.vercel.app/">
+<meta name="theme-color" content="#123a78">
+<link rel="icon" href="assets/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icon-180.png">
+<link rel="apple-touch-icon" sizes="192x192" href="assets/icon-192.png">
+<meta name="apple-mobile-web-app-title" content="شهادة إنجاز">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<h1 class="sr-only">شهادة إنجاز وتحفيز — مولّد شهادات تقدير للمعلمين</h1>
+<header class="topbar">
+  <div class="wrap bar">
+    <a class="brand" href="#">
+      <img class="brand-mark" src="assets/icon-192.png" alt="شهادة إنجاز وتحفيز">
+      <span class="brand-txt">
+        <span class="brand-main">شهادة إنجاز وتحفيز</span>
+        <span class="brand-sub">شهادات التقدير للمعلمين</span>
+      </span>
+    </a>
+    <div class="head-actions">
+      <button class="btn btn-ghost btn-sm" id="btnSettings" type="button" title="الإعدادات">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1 1.56V21a2 2 0 1 1-4 0v-.09a1.7 1.7 0 0 0-1.11-1.56 1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.7 1.7 0 0 0 .34-1.87 1.7 1.7 0 0 0-1.56-1H3a2 2 0 1 1 0-4h.09A1.7 1.7 0 0 0 4.65 8.6a1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.7 1.7 0 0 0 1.87.34H9a1.7 1.7 0 0 0 1-1.56V3a2 2 0 1 1 4 0v.09a1.7 1.7 0 0 0 1 1.56 1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.7 1.7 0 0 0-.34 1.87V9a1.7 1.7 0 0 0 1.56 1H21a2 2 0 1 1 0 4h-.09a1.7 1.7 0 0 0-1.51 1z"/></svg>
+        الإعدادات
+      </button>
+      <button class="btn btn-ghost btn-sm" id="btnReset" type="button" title="العودة إلى الإعدادات الافتراضية">إعادة ضبط</button>
+    </div>
+  </div>
+</header>
+
+<section class="motto" aria-label="تنبيه عند إصدار الشهادة">
+  <div class="wrap motto-in">
+    <p class="motto-line">لا تصدر شهادة لمن لا يستحقها</p>
+    <span class="motto-sep" aria-hidden="true"></span>
+    <p class="motto-verse">﴿سَتُكْتَبُ شَهَادَتُهُمْ وَيُسْأَلُونَ﴾</p>
+  </div>
+</section>
+
+<main class="wrap layout">
+  <noscript><div class="card" style="margin:0 0 14px">هذا الموقع يعمل داخل المتصفح بالكامل، ويحتاج تشغيل JavaScript لإنشاء الشهادات وتحميلها. الرجاء تشغيله ثم إعادة تحميل الصفحة.</div></noscript>
+  <section class="panel" id="controls">
+
+    <div class="card">
+      <h2 class="card-h">١. لغة الشهادة واتجاهها</h2>
+      <div class="seg" id="langSeg" role="group" aria-label="لغة الشهادة">
+        <button type="button" class="seg-btn is-on" data-val="ar">العربية</button>
+        <button type="button" class="seg-btn" data-val="en">الإنجليزية</button>
+        <button type="button" class="seg-btn" data-val="es">الإسبانية</button>
+      </div>
+      <p class="note" id="dirNote">اتجاه الشهادة من اليمين إلى اليسار، وتُطبَّق نصوص عربية جاهزة قابلة للتعديل.</p>
+      <label class="lbl mt12">اتجاه الشهادة</label>
+      <div class="seg" id="orientSeg" role="group" aria-label="اتجاه الشهادة">
+        <button type="button" class="seg-btn is-on" data-val="landscape">عرضية</button>
+        <button type="button" class="seg-btn" data-val="portrait">طولية</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="card-h" id="studentsHead">٢. أسماء الطلاب</h2>
+      <label class="lbl" for="students">اسم واحد في كل سطر <span class="hint">(أو الصق جميع الأسماء دفعة واحدة)</span></label>
+      <textarea id="students" rows="6" placeholder="أحمد محمد&#10;فاطمة علي&#10;يوسف حسن"></textarea>
+      <div class="row between mt8">
+        <span class="count" id="studentsCount">٠ اسم</span>
+        <div class="row gap8">
+          <button class="btn btn-soft btn-sm" type="button" id="btnUpload">رفع ملف إكسل أو ملف نصي</button>
+          <input type="file" id="fileInput" accept=".txt,.csv,.xlsx,.xls,.tsv" hidden>
+        </div>
+      </div>
+      <p class="note" id="uploadNote" hidden></p>
+      <label class="lbl mt12" for="teacher"><span id="teacherLblTxt">اسم المعلم</span> <span class="hint">(يظهر في الشهادة وفي التوقيع)</span></label>
+      <input type="text" id="teacher" placeholder="مثال: أ. محمد عبد الله">
+    </div>
+
+    <div class="card">
+      <label class="lbl" id="genderLbl">صيغة النص (الطالب / الطالبة)</label>
+      <div class="seg" id="genderSeg" role="group" aria-label="صيغة النص">
+        <button type="button" class="seg-btn is-on" data-val="m">طالب</button>
+        <button type="button" class="seg-btn" data-val="f">طالبة</button>
+        <button type="button" class="seg-btn" data-val="mixed">مختلط</button>
+      </div>
+      <p class="note">تبديل الصيغة يغيّر صياغة النص كله (الطالب/الطالبة، المعلم/المعلمة، الضمائر) في الخانات التي لم تُعدَّل يدويًا.</p>
+    </div>
+
+    <div class="card">
+      <h2 class="card-h">٣. نص الشهادة</h2>
+      <label class="lbl" for="title">عنوان الشهادة</label>
+      <input type="text" id="title" value="شهادة تقدير">
+      <label class="lbl mt10" for="intro">السطر التمهيدي</label>
+      <input type="text" id="intro" value="تشهد إدارة برنامج تصحيح الفاتحة بأن الطالب/الطالبة:">
+      <label class="lbl mt10" for="body">نص الإنجاز</label>
+      <textarea id="body" rows="3"></textarea>
+      <label class="lbl mt10" for="closing">سطر الختام <span class="hint">(اتركه فارغًا إذا لم ترغب في ظهوره)</span></label>
+      <input type="text" id="closing" value="نسأل الله أن يبارك في علمه وعمله، وأن ينفع به">
+      <p class="note">يمكنك كتابة <b>{name}</b> في أي نص ليحل محله اسم الطالب، و<b>{teacher}</b> ليحل محله اسم المعلم.</p>
+
+      <label class="switch mt14"><input type="checkbox" id="showBadge" checked><span>إطار العنوان (شريط العنوان)</span></label>
+      <div class="frames" id="badgeGrid"></div>
+      <div class="row between mt8">
+        <label class="lbl" for="badgeColor" style="margin:0">لون الإطار</label>
+        <div class="row gap8">
+          <input type="color" id="badgeColor" value="#c9a25c">
+          <button class="btn btn-soft btn-xs" type="button" id="badgeColorReset">لون افتراضي</button>
+          <button class="btn btn-soft btn-xs" type="button" id="badgeUploadBtn">رفع إطار</button>
+          <button class="btn btn-soft btn-xs" type="button" id="badgeDeleteBtn">حذف المرفوع</button>
+          <input type="file" id="badgeFile" accept="image/*" hidden>
+        </div>
+      </div>
+      <div class="range-row"><input type="range" id="badgeSize" min="50" max="200" value="100" aria-label="حجم إطار العنوان"><span class="val" id="badgeSizeVal">١٠٠٪</span></div>
+      <div class="two">
+        <div>
+          <label class="lbl" for="badgeAlign">موضع الإطار</label>
+          <select id="badgeAlign">
+            <option value="center">وسط</option>
+            <option value="right">يمين</option>
+            <option value="left">شمال</option>
+          </select>
+        </div>
+        <div>
+          <label class="lbl" for="badgeOffset">إزاحة لأعلى/لأسفل</label>
+          <input type="range" id="badgeOffset" min="-60" max="120" value="0" aria-label="إزاحة إطار العنوان لأعلى أو لأسفل">
+        </div>
+      </div>
+      <p class="note">النص داخل الإطار هو «عنوان الشهادة» في الأعلى، والنص الذي تحته هو «نص السطر تحت الشعار». يُعدَّل كل منهما على حدة.</p>
+
+      <label class="lbl mt14">تباعد الأسطر</label>
+      <div class="range-row"><input type="range" id="lineGap" min="80" max="170" value="100" aria-label="تباعد الأسطر"><span class="val" id="lineGapVal">١٠٠٪</span></div>
+      <div class="row between mt8">
+        <div class="row gap8"><label class="lbl" for="titleColor" style="margin:0">لون العنوان</label><input type="color" id="titleColor" value="#123a78"><button class="btn btn-soft btn-xs" type="button" id="titleColorReset">افتراضي</button></div>
+        <div class="row gap8"><label class="lbl" for="bodyColor" style="margin:0">لون النص</label><input type="color" id="bodyColor" value="#123a78"><button class="btn btn-soft btn-xs" type="button" id="bodyColorReset">افتراضي</button></div>
+      </div>
+
+      <label class="lbl mt14">خط كل نص على حدة</label>
+      <div class="two">
+        <div><label class="lbl" for="fontTitle">العنوان</label><select id="fontTitle"><option value="">حسب الخط العام</option>            <option value="cairo">كايرو</option>
+            <option value="amiri">أميري</option>
+            <option value="reem">ريم كوفي</option>
+            <option value="naskh">نسخ</option>
+            <option value="almarai">المراعي</option>
+            <option value="tajawal">تجوال</option>
+            <option value="messiri">المسيري</option>
+            <option value="ruqaa">عارف رقعة</option>
+            <option value="rakkas">ركّاز</option></select></div>
+        <div><label class="lbl" for="fontName">اسم الطالب</label><select id="fontName"><option value="">حسب خط العنوان</option>            <option value="cairo">كايرو</option>
+            <option value="amiri">أميري</option>
+            <option value="reem">ريم كوفي</option>
+            <option value="naskh">نسخ</option>
+            <option value="almarai">المراعي</option>
+            <option value="tajawal">تجوال</option>
+            <option value="messiri">المسيري</option>
+            <option value="ruqaa">عارف رقعة</option>
+            <option value="rakkas">ركّاز</option></select></div>
+      </div>
+      <div class="two mt8">
+        <div><label class="lbl" for="fontIntro">السطر التمهيدي</label><select id="fontIntro"><option value="">حسب الخط العام</option>            <option value="cairo">كايرو</option>
+            <option value="amiri">أميري</option>
+            <option value="reem">ريم كوفي</option>
+            <option value="naskh">نسخ</option>
+            <option value="almarai">المراعي</option>
+            <option value="tajawal">تجوال</option>
+            <option value="messiri">المسيري</option>
+            <option value="ruqaa">عارف رقعة</option>
+            <option value="rakkas">ركّاز</option></select></div>
+        <div><label class="lbl" for="fontBody">نص الإنجاز</label><select id="fontBody"><option value="">حسب الخط العام</option>            <option value="cairo">كايرو</option>
+            <option value="amiri">أميري</option>
+            <option value="reem">ريم كوفي</option>
+            <option value="naskh">نسخ</option>
+            <option value="almarai">المراعي</option>
+            <option value="tajawal">تجوال</option>
+            <option value="messiri">المسيري</option>
+            <option value="ruqaa">عارف رقعة</option>
+            <option value="rakkas">ركّاز</option></select></div>
+      </div>
+      <label class="lbl mt8" for="fontClosing">سطر الختام</label>
+      <select id="fontClosing"><option value="">حسب الخط العام</option>            <option value="cairo">كايرو</option>
+            <option value="amiri">أميري</option>
+            <option value="reem">ريم كوفي</option>
+            <option value="naskh">نسخ</option>
+            <option value="almarai">المراعي</option>
+            <option value="tajawal">تجوال</option>
+            <option value="messiri">المسيري</option>
+            <option value="ruqaa">عارف رقعة</option>
+            <option value="rakkas">ركّاز</option></select>
+    </div>
+
+    <div class="card">
+      <h2 class="card-h">٤. الشارة والشعار والختم والتوقيع</h2>
+
+      <label class="lbl">الشارة العلوية</label>
+      <div class="switch-row">
+        <label class="switch"><input type="checkbox" id="showLogo" checked><span>إظهار الشارة العلوية</span></label>
+      </div>
+      <div class="seg mt8" id="topModeSeg" role="group" aria-label="نوع الشارة العلوية">
+        <button type="button" class="seg-btn is-on" data-val="logo">الشعار الأصلي</button>
+        <button type="button" class="seg-btn" data-val="drawn">شارة مرسومة</button>
+      </div>
+
+      <div id="logoPane">
+        <div class="mini-actions mt8">
+          <button class="btn btn-soft btn-xs" type="button" id="logoSmaller">تصغير</button>
+          <button class="btn btn-soft btn-xs" type="button" id="logoBigger">تكبير</button>
+          <button class="btn btn-soft btn-xs" type="button" id="logoUploadBtn">رفع شعار</button>
+          <input type="file" id="logoFile" accept="image/*" hidden>
+        </div>
+        <div class="range-row"><input type="range" id="logoSize" min="40" max="220" value="100" aria-label="حجم الشعار"><span class="val" id="logoSizeVal">١٠٠٪</span></div>
+        <p class="note">الشعار الأصلي هو المربع الذهبي «شهادة / تقدير» الذي كان في التصميم السابق، والنص الذي بداخله جزء من الصورة نفسها.</p>
+      </div>
+
+      <div id="drawnPane" hidden>
+        <div class="frames" id="medallionGrid"></div>
+        <div class="two mt8">
+          <div><label class="lbl" for="medallionL1">السطر الأول</label><input type="text" id="medallionL1" placeholder="شهادة شكر"></div>
+          <div><label class="lbl" for="medallionL2">السطر الثاني</label><input type="text" id="medallionL2" placeholder="وتقدير"></div>
+        </div>
+        <div class="row between mt8">
+          <label class="lbl" for="medallionColor" style="margin:0">لون الشارة</label>
+          <div class="row gap8">
+            <input type="color" id="medallionColor" value="#c9a25c">
+            <button class="btn btn-soft btn-xs" type="button" id="medallionColorReset">لون افتراضي</button>
+          </div>
+        </div>
+        <div class="range-row"><input type="range" id="medallionSize" min="50" max="200" value="100" aria-label="حجم الشارة"><span class="val" id="medallionSizeVal">١٠٠٪</span></div>
+        <div class="two">
+          <div>
+            <label class="lbl" for="medallionAlign">موضع الشارة</label>
+            <select id="medallionAlign"><option value="center">وسط</option><option value="right">يمين</option><option value="left">شمال</option></select>
+          </div>
+          <div>
+            <label class="lbl" for="medallionOffset">إزاحة لأعلى/لأسفل</label>
+            <input type="range" id="medallionOffset" min="-60" max="140" value="0" aria-label="إزاحة الشارة">
+          </div>
+        </div>
+        <div class="mini-actions mt8">
+          <button class="btn btn-soft btn-xs" type="button" id="medallionUploadBtn">رفع صورة شارة</button>
+          <button class="btn btn-soft btn-xs" type="button" id="medallionDeleteBtn">حذف المرفوع</button>
+          <input type="file" id="medallionFile" accept="image/*" hidden>
+        </div>
+        <p class="note">النسخة المرسومة تطابق إطار الشعار نفسه (إطار ذهبي مزدوج ونجمة وزوايا)، مع نص قابل للتعديل يتوزّع تلقائيًا على سطرين أو ثلاثة بحسب الشكل. الخانات الفارغة تأخذ النص الافتراضي حسب لغة الشهادة، وإذا رفعت صورة ظهرت بدل الرسم.</p>
+      </div>
+
+      <label class="lbl mt14">شعارا الزاويتين</label>
+      <div class="switch-row">
+        <label class="switch"><input type="checkbox" id="showLogoRight" checked><span>شعار اليمين (تصحيح الفاتحة)</span></label>
+        <div class="mini-actions">
+          <button class="btn btn-soft btn-xs" type="button" id="logoRightSmaller">تصغير</button>
+          <button class="btn btn-soft btn-xs" type="button" id="logoRightBigger">تكبير</button>
+          <button class="btn btn-soft btn-xs" type="button" id="logoRightUploadBtn">رفع شعار</button>
+          <button class="btn btn-soft btn-xs" type="button" id="logoRightDelete">حذف</button>
+          <input type="file" id="logoRightFile" accept="image/*" hidden>
+        </div>
+      </div>
+      <div class="range-row"><input type="range" id="logoRightSize" min="40" max="240" value="100" aria-label="حجم شعار اليمين"><span class="val" id="logoRightSizeVal">١٠٠٪</span></div>
+      <div class="switch-row mt10">
+        <label class="switch"><input type="checkbox" id="showLogoLeft" checked><span>شعار الشمال (بداية المقرئ)</span></label>
+        <div class="mini-actions">
+          <button class="btn btn-soft btn-xs" type="button" id="logoLeftSmaller">تصغير</button>
+          <button class="btn btn-soft btn-xs" type="button" id="logoLeftBigger">تكبير</button>
+          <button class="btn btn-soft btn-xs" type="button" id="logoLeftUploadBtn">رفع شعار</button>
+          <button class="btn btn-soft btn-xs" type="button" id="logoLeftDelete">حذف</button>
+          <input type="file" id="logoLeftFile" accept="image/*" hidden>
+        </div>
+      </div>
+      <div class="range-row"><input type="range" id="logoLeftSize" min="40" max="240" value="100" aria-label="حجم شعار الشمال"><span class="val" id="logoLeftSizeVal">١٠٠٪</span></div>
+      <p class="note">كل شعار بيتحكم فيه لوحده: إظهار/إخفاء، تكبير/تصغير، ورفع شعار مختلف. ولو رفعت صورة شعار جديد، «إعادة ضبط» بترجّع الافتراضي.</p>
+
+      <div class="switch-row mt14">
+        <label class="switch"><input type="checkbox" id="showSeal" checked><span>الختم</span></label>
+        <div class="mini-actions">
+          <button class="btn btn-soft btn-xs" type="button" id="sealSmaller">تصغير</button>
+          <button class="btn btn-soft btn-xs" type="button" id="sealBigger">تكبير</button>
+          <button class="btn btn-soft btn-xs" type="button" id="sealUploadBtn">رفع ختم</button>
+          <input type="file" id="sealFile" accept="image/*" hidden>
+        </div>
+      </div>
+      <div class="range-row"><input type="range" id="sealSize" min="50" max="200" value="100" aria-label="حجم الختم"><span class="val" id="sealSizeVal">١٠٠٪</span></div>
+      <div class="row between mt8">
+        <label class="lbl" for="sealColor" style="margin:0">لون الختم</label>
+        <div class="row gap8">
+          <input type="color" id="sealColor" value="#2b2d8f">
+          <button class="btn btn-soft btn-xs" type="button" id="sealColorReset">لون افتراضي</button>
+          <button class="btn btn-soft btn-xs" type="button" id="sealDeleteBtn">حذف الختم المرفوع</button>
+        </div>
+      </div>
+      <label class="lbl mt10">شكل الختم</label>
+      <div class="frames" id="sealGrid"></div>
+      <label class="lbl mt10">نص الختم</label>
+      <div class="two">
+        <div><input type="text" id="sealL1" placeholder="تصحيح" aria-label="السطر الأول في الختم"></div>
+        <div><input type="text" id="sealL2" placeholder="الفاتحة" aria-label="السطر الثاني في الختم"></div>
+      </div>
+      <input type="text" id="sealL3" class="mt8" placeholder="معتمدة" aria-label="السطر الثالث في الختم">
+      <p class="note">الخانات الفاضية بتستخدم النص الافتراضي. ولو رفعت صورة ختم خاصة بيك، بتظهر بدل الرسم تمامًا.</p>
+
+      <div class="switch-row mt14">
+        <label class="switch"><input type="checkbox" id="showSig" checked><span>التوقيع</span></label>
+        <div class="mini-actions">
+          <button class="btn btn-soft btn-xs" type="button" id="sigUploadBtn">رفع صورة توقيع</button>
+          <input type="file" id="sigFile" accept="image/*" hidden>
+        </div>
+      </div>
+      <label class="lbl mt12">جنس المعلم</label>
+      <div class="seg" id="teacherGenderSeg" role="group" aria-label="جنس المعلم">
+        <button type="button" class="seg-btn is-on" data-val="m">معلم</button>
+        <button type="button" class="seg-btn" data-val="f">معلمة</button>
+      </div>
+      <label class="lbl mt8" for="sigRole">صفة الموقّع</label>
+      <input type="text" id="sigRole" value="المعلم">
+      <p class="note">إذا لم ترفع صورة توقيع، يبقى سطر التوقيع فارغًا لتوقيعه بخط اليد، ويُكتب تحته اسم المعلم وصفته.</p>
+    </div>
+
+    <div class="card">
+      <h2 class="card-h">٥. التاريخ</h2>
+      <label class="switch"><input type="checkbox" id="showDates" checked><span>إظهار التاريخ في الشهادة</span></label>
+      <div class="two mt10">
+        <div>
+          <label class="lbl" for="hijri">التاريخ الهجري <span class="hint">(يمين)</span></label>
+          <input type="text" id="hijri">
+        </div>
+        <div>
+          <label class="lbl" for="greg">التاريخ الميلادي <span class="hint">(شمال)</span></label>
+          <input type="text" id="greg">
+        </div>
+      </div>
+      <button class="btn btn-soft btn-sm mt10" type="button" id="btnToday">تحديث إلى تاريخ اليوم</button>
+    </div>
+
+    <div class="card">
+      <h2 class="card-h">٦. التصميم والألوان</h2>
+      <label class="lbl">اللون</label>
+      <div class="swatches" id="themeGrid"></div>
+      <label class="lbl mt12">الإطار</label>
+      <div class="frames" id="frameGrid"></div>
+      <label class="lbl mt12" for="fontSel">خط الشهادة العربية</label>
+      <select id="fontSel">
+        <option value="cairo">كايرو (الافتراضي)</option>
+        <option value="amiri">أميري (كلاسيكي)</option>
+        <option value="reem">ريم كوفي (للعناوين)</option>
+        <option value="naskh">نسخ</option>
+        <option value="almarai">المراعي</option>
+        <option value="tajawal">تجوال</option>
+        <option value="messiri">المسيري</option>
+        <option value="ruqaa">عارف رقعة</option>
+        <option value="rakkas">ركّاز</option>
+      </select>
+      <p class="note">الشهادات الإنجليزية والإسبانية تُكتب بخط لاتيني مخصص لها تلقائيًا.</p>
+      <div class="switch-row mt12">
+        <label class="switch"><input type="checkbox" id="showPattern" checked><span>زخرفة خلفية</span></label>
+        <label class="switch"><input type="checkbox" id="showTable" checked><span>جدول البيانات</span></label>
+      </div>
+      <label class="switch mt10"><input type="checkbox" id="showBrand" checked><span>سطر الوصف تحت الشعار</span></label>
+      <label class="lbl mt8" for="brandSub">نص السطر تحت الشعار</label>
+      <input type="text" id="brandSub" value="برنامج تصحيح الفاتحة">
+      <label class="switch mt10"><input type="checkbox" id="showIssuer" checked><span>سطر الجهة المُصدرة (أسفل الشهادة)</span></label>
+      <input type="text" id="issuer" value="شهادة صادرة من منصة تصحيح الفاتحة - برنامج بداية المقرئ" aria-label="نص سطر الجهة المُصدرة">
+    </div>
+
+    <div class="card">
+      <h2 class="card-h">٧. حفظ التصميم</h2>
+      <div class="row gap8">
+        <input type="text" id="presetName" placeholder="اسم التصميم، مثال: أزرق ذهبي" class="grow" aria-label="اسم التصميم">
+        <button class="btn btn-primary btn-sm" type="button" id="btnSavePreset">حفظ التصميم</button>
+      </div>
+      <div class="presets" id="presetList"></div>
+      <button class="btn btn-soft btn-sm mt12" type="button" id="btnSaveDefaults">حفظ الإعدادات الحالية كافتراضي دائم</button>
+      <p class="note">تُحفظ جميع الإعدادات تلقائيًا في المتصفح، وتعود كما كانت عند الدخول في المرة التالية. ويمكن استعادة أي تصميم محفوظ بضغطة واحدة.</p>
+    </div>
+  </section>
+
+  <section class="panel preview-panel">
+    <div class="card preview-card">
+      <div class="preview-head">
+        <h2 class="card-h">معاينة الشهادة</h2>
+        <span class="badge" id="previewBadge">عرضية</span>
+      </div>
+      <div class="canvas-wrap" id="canvasWrap">
+        <canvas id="preview"></canvas>
+      </div>
+      <div class="actions">
+        <button class="btn btn-primary" type="button" id="btnOne">تحميل الشهادة صورة</button>
+        <button class="btn btn-primary" type="button" id="btnPdf">تحميل الشهادة PDF</button>
+      </div>
+      <div class="actions">
+        <button class="btn btn-gold" type="button" id="btnZip">تحميل الكل صورًا (ZIP)</button>
+        <button class="btn btn-gold" type="button" id="btnZipPdf">تحميل الكل PDF (ZIP)</button>
+      </div>
+      <div class="actions">
+        <button class="btn btn-soft" type="button" id="btnSeq">تحميل الكل صورًا بالتتابع</button>
+      </div>
+      <div class="row between mt10">
+        <label class="lbl" for="formatSel" style="margin:0">صيغة الصورة</label>
+        <select id="formatSel" style="max-width:210px">
+          <option value="png">PNG — أعلى جودة</option>
+          <option value="jpg">JPG — أصغر حجمًا</option>
+        </select>
+      </div>
+      <div class="progress" id="progress" hidden><div class="bar" id="progressBar"></div><span id="progressTxt"></span></div>
+      <p class="note" id="statusNote" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot wrap">
+  <span class="foot-line">شهادة إنجاز وتحفيز — يعمل بلا إنترنت بالكامل</span>
+  <div class="foot-social">
+    <a class="soc soc-wa" href="https://whatsapp.com/channel/0029Vb9S6Ob8qIzlr17t2j1O" target="_blank" rel="noopener noreferrer" aria-label="قناة واتساب" title="قناة واتساب">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    </a>
+    <a class="soc soc-tg" href="https://t.me/talfatha" target="_blank" rel="noopener noreferrer" aria-label="قناة تليجرام" title="قناة تليجرام">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+    </a>
+    <button class="soc soc-install" id="btnInstall" type="button" aria-label="تثبيت التطبيق على الجهاز" title="تثبيت التطبيق على الجهاز" hidden>
+      <svg class="ins-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.5v10.5"/><path d="M7.6 10.1 12 14.5l4.4-4.4"/><path d="M4.5 16.5v2.2a1.8 1.8 0 0 0 1.8 1.8h11.4a1.8 1.8 0 0 0 1.8-1.8v-2.2"/></svg>
+      <span class="soc-lbl">ثبّت التطبيق</span>
+    </button>
+  </div>
+</footer>
+
+<div class="ip" id="installBanner" hidden role="region" aria-label="تثبيت التطبيق">
+  <img class="ip-ico" src="assets/icon-192.png" alt="" width="44" height="44">
+  <div class="ip-txt">
+    <strong class="ip-title">ثبّت التطبيق على جهازك</strong>
+    <span class="ip-sub" id="installBannerSub">يعمل بلا إنترنت بعد أول زيارة، ويظهر على شاشتك الرئيسية.</span>
+  </div>
+  <button class="btn btn-primary ip-yes" id="installBannerYes" type="button">تثبيت</button>
+  <button class="ip-x" id="installBannerNo" type="button" aria-label="إغلاق الاقتراح">&#215;</button>
+</div>
+
+<div class="it-wrap" id="installTip" hidden>
+  <div class="it-back" data-it-close></div>
+  <div class="it-card" role="dialog" aria-modal="true" aria-labelledby="itTitle">
+    <button class="it-x" type="button" data-it-close aria-label="إغلاق">&#215;</button>
+    <h3 class="it-title" id="itTitle">تثبيت التطبيق على الآيفون والآيباد</h3>
+    <ol class="it-steps">
+      <li><span class="it-n">١</span><span class="it-t">اضغط زر المشاركة <svg class="it-share" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="M8 6.5 12 3l4 3.5"/><path d="M7 11H5.5A1.5 1.5 0 0 0 4 12.5v6A1.5 1.5 0 0 0 5.5 20h13a1.5 1.5 0 0 0 1.5-1.5v-6A1.5 1.5 0 0 0 18.5 11H17"/></svg> في شريط سفاري.</span></li>
+      <li><span class="it-n">٢</span><span class="it-t">اختر «إضافة إلى الشاشة الرئيسية».</span></li>
+      <li><span class="it-n">٣</span><span class="it-t">اضغط «إضافة»، وسيظهر التطبيق على شاشتك ويعمل بلا إنترنت.</span></li>
+    </ol>
+  </div>
+</div>
+
+<script src="js/zip.js"></script>
+<script src="js/xlsx.js"></script>
+<script src="js/pdf.js"></script>
+<script src="js/render.js"></script>
+<script src="js/app.js"></script>
+<script>
+if ("serviceWorker" in navigator) {
+  addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });
+}
+
+/* تثبيت التطبيق على الجهاز */
+(function () {
+  var btn = document.getElementById("btnInstall");
+  var tip = document.getElementById("installTip");
+  if (!btn || !tip) return;
+
+  var deferred = null;
+  var ua = navigator.userAgent || "";
+  var isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  var standalone = function () {
+    return (window.matchMedia && matchMedia("(display-mode: standalone)").matches) || navigator.standalone === true;
+  };
+
+  function reveal() { if (!standalone()) btn.hidden = false; }
+  function conceal() { btn.hidden = true; }
+
+  function openTip() {
+    tip.hidden = false;
+    document.documentElement.classList.add("it-open");
+    var x = tip.querySelector(".it-x");
+    if (x) x.focus();
+  }
+  function closeTip() {
+    tip.hidden = true;
+    document.documentElement.classList.remove("it-open");
+    btn.focus();
+  }
+
+  tip.addEventListener("click", function (e) {
+    if (e.target.closest("[data-it-close]")) closeTip();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && !tip.hidden) closeTip();
+  });
+
+  btn.addEventListener("click", function () {
+    if (deferred) {
+      var ev = deferred;
+      deferred = null;
+      conceal();
+      try { ev.prompt(); } catch (err) { }
+      if (ev.userChoice && ev.userChoice.then) {
+        ev.userChoice.then(function (res) {
+          if (!res || res.outcome !== "accepted") { if (isIOS) { } else if (!standalone()) reveal(); }
+        }).catch(function () { });
+      }
+      return;
+    }
+    if (isIOS) openTip();
+  });
+
+  addEventListener("beforeinstallprompt", function (e) {
+    e.preventDefault();
+    deferred = e;
+    reveal();
+  });
+  addEventListener("appinstalled", function () {
+    deferred = null;
+    conceal();
+  });
+
+  /* اقتراح أول زيارة: يظهر مرة واحدة بس، وبيسكت خالص بعد التثبيت أو الإغلاق */
+  var banner = document.getElementById("installBanner");
+  var bYes = document.getElementById("installBannerYes");
+  var bNo = document.getElementById("installBannerNo");
+  var bSub = document.getElementById("installBannerSub");
+  var ASK_KEY = "shahadatayn.installAsk.v1";
+
+  function askedAlready() {
+    try { return localStorage.getItem(ASK_KEY) === "1"; } catch (e) { return true; }
+  }
+  function rememberAsked() {
+    try { localStorage.setItem(ASK_KEY, "1"); } catch (e) { }
+  }
+  function hideBanner() {
+    if (!banner) return;
+    banner.hidden = true;
+    document.body.classList.remove("has-install-banner");
+  }
+  function showBanner() {
+    if (!banner || standalone() || askedAlready()) return;
+    if (!deferred && !isIOS) return;
+    if (bSub && isIOS) bSub.textContent = "اضغط زر المشاركة ثم «إضافة إلى الشاشة الرئيسية»، وبعدها يعمل بلا إنترنت.";
+    if (bYes) bYes.textContent = isIOS ? "الطريقة" : "تثبيت";
+    banner.hidden = false;
+    document.body.classList.add("has-install-banner");
+  }
+
+  if (bYes) bYes.addEventListener("click", function () {
+    rememberAsked();
+    if (deferred) {
+      var ev = deferred;
+      deferred = null;
+      conceal();
+      hideBanner();
+      try { ev.prompt(); } catch (err) { }
+      if (ev.userChoice && ev.userChoice.then) {
+        ev.userChoice.then(function (res) {
+          if (!res || res.outcome !== "accepted") { if (!isIOS && !standalone()) reveal(); }
+        }).catch(function () { });
+      }
+      return;
+    }
+    hideBanner();
+    if (isIOS) openTip();
+  });
+  if (bNo) bNo.addEventListener("click", function () { rememberAsked(); hideBanner(); });
+  addEventListener("beforeinstallprompt", function () { if (!banner.hidden) return; setTimeout(showBanner, 900); });
+  addEventListener("appinstalled", function () { rememberAsked(); hideBanner(); });
+  if (isIOS && !standalone() && !askedAlready()) setTimeout(showBanner, 1600);
+
+  if (standalone()) conceal();
+  else if (isIOS) reveal();
+
+  if (window.matchMedia) {
+    var mq = matchMedia("(display-mode: standalone)");
+    var onChange = function () { if (mq.matches) conceal(); };
+    if (mq.addEventListener) mq.addEventListener("change", onChange);
+    else if (mq.addListener) mq.addListener(onChange);
+  }
+})();
+</script>
+</body>
+</html>
