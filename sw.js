@@ -1,5 +1,5 @@
 /* شهادة إنجاز وتحفيز — Service Worker: الموقع يشتغل أوفلاين بعد أول زيارة */
-var CACHE = 'shahadatayn-v12';
+var CACHE = 'shahadatayn-v13';
 var ASSETS = [
   './',
   './index.html',

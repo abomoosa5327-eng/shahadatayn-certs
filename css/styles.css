@@ -280,3 +280,17 @@ body.has-install-banner .toast{bottom:104px}
   .ip-sub{font-size:.7rem}
   .ip-yes{font-size:.8rem}
 }
+
+/* شعارا الجهتين + رابط منصة ختمتين */
+.partners{display:flex;gap:12px;justify-content:center;align-items:center;margin-top:14px}
+.p-card{display:inline-flex;align-items:center;justify-content:center;width:62px;height:62px;border-radius:16px;background:#fff;border:1px solid var(--line);box-shadow:0 6px 16px rgba(11,61,107,.08)}
+.p-card img{max-width:42px;max-height:46px;width:auto;height:auto;object-fit:contain;display:block}
+.khatma{display:inline-flex;align-items:center;gap:6px;margin-top:10px;padding:7px 15px;border-radius:999px;border:1px solid #dcc9a4;background:linear-gradient(180deg,#fffdf8,#f7efdc);color:#8a6a2f;font-size:.8rem;font-weight:800;text-decoration:none;transition:box-shadow .15s ease,color .15s ease,border-color .15s ease,transform .15s ease}
+.khatma:hover{color:#6f5322;border-color:var(--gold);box-shadow:0 10px 22px rgba(201,162,92,.28);transform:translateY(-1px)}
+.khatma-txt{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;text-decoration-color:rgba(201,162,92,.85)}
+.khatma-ico{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:400px){
+  .p-card{width:56px;height:56px;border-radius:14px}
+  .p-card img{max-width:38px;max-height:42px}
+  .khatma{font-size:.76rem;padding:6px 13px}
+}
