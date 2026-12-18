@@ -1355,7 +1355,7 @@
       state.greg = state.greg || d.greg;
     }
     try {
-      await Promise.all([
+      await Promise.race([Promise.all([
         document.fonts.load('700 40px Cairo', 'شهادة'),
         document.fonts.load('400 40px Amiri', 'شهادة'),
         document.fonts.load('600 40px "Reem Kufi"', 'شهادة'),
@@ -1367,7 +1367,7 @@
         document.fonts.load('400 40px Rakkas', 'شهادة'),
         document.fonts.load('400 40px Inter', 'Certificate'),
         document.fonts.load('700 40px "Playfair Display"', 'Certificate')
-      ]);
+      ]), new Promise(function (res) { setTimeout(res, 1200); })]);
     } catch (e) { }
     defaultCorner.right = await loadImage('assets/logo-tashih.png').catch(function () { return null; });
     defaultCorner.left = await loadImage('assets/logo-bidaya.png').catch(function () { return null; });
@@ -1395,6 +1395,15 @@
     applyLang();
     syncUI();
     renderPreview();
+    /* الكشف بعد أول رسم واحد — من غير أي تظبيط مقاسات بعده */
+    var brandImg = document.querySelector('.brand-mark');
+    if (brandImg && !(brandImg.complete && brandImg.naturalWidth)) {
+      await Promise.race([
+        new Promise(function (res) { brandImg.addEventListener('load', res); brandImg.addEventListener('error', res); }),
+        new Promise(function (res) { setTimeout(res, 400); })
+      ]);
+    }
+    document.documentElement.classList.remove('booting');
 
     /* اختبارات داخلية: نفس الدوال المستخدمة في الواجهة */
     window.App = {

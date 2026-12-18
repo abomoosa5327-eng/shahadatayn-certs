@@ -21,9 +21,15 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/cairo-var-arabic.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/cairo-var-latin.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/amiri-400-arabic.woff2">
+<link rel="preload" as="image" href="assets/icon-192.png">
+<script>document.documentElement.classList.add("booting");setTimeout(function(){document.documentElement.classList.remove("booting");},2500);</script>
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+<noscript><style>html.booting body{opacity:1!important;pointer-events:auto!important}</style></noscript>
 <h1 class="sr-only">شهادة إنجاز وتحفيز — مولّد شهادات تقدير للمعلمين</h1>
 <header class="topbar">
   <div class="wrap bar">
@@ -388,7 +394,7 @@
         <span class="badge" id="previewBadge">عرضية</span>
       </div>
       <div class="canvas-wrap" id="canvasWrap">
-        <canvas id="preview"></canvas>
+        <canvas id="preview" width="1754" height="1240"></canvas>
       </div>
       <div class="actions">
         <button class="btn btn-primary" type="button" id="btnOne">تحميل الشهادة صورة</button>
